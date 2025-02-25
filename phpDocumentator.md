@@ -1,11 +1,11 @@
 # Narzędzie phpDocumentator
 Link: https://www.phpdoc.org/
 
-# Instalacja
+## Instalacja
 To narzędzie jest dostępne do pobrania jako PHParchiwum `phar` przez ?społeczność PHP
 
-# Użycie
+## Użycie
 `./phpDocumentator -d katalogKlas mojaDokumentacja`
 
-# Wynik
+## Wynik
 Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
