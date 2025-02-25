@@ -1,12 +1,13 @@
 # Narzędzie PyDoc
 Link: https://docs.python.org/3/library/pydoc.html
 
-## Instalacja
+# Instalacja
 To narzędzie jest dostępne jako moduł do instalacji z managera pakietów pip dołączony do Interpretera przez twórców Python'a
 
 `pip install pydoc`
 `python3 -m pip install pydoc`
-## Użycie
+
+# Użycie
 Gdy moduł pydoc jest zarejestrowany jako aplikacja w systemie opercyjnym:
 
 `pydoc -w MojaKlasa`
@@ -19,5 +20,5 @@ Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:
 
 `python3 -m pydoc -w MojModul/MojaKlasa`
 
-## Wynik
+# Wynik
 Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
