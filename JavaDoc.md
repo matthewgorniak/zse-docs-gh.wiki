@@ -14,4 +14,4 @@ To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
 
 ## Wynik
 
-Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
+![image](https://github.com/user-attachments/assets/f191fedc-f869-4fb8-9d6f-0e8a2b7db61f)
